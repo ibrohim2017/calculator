@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Kalkulyator</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            background: #31384a;
+            font-family: Arial, sans-serif;
+            padding-top: 60px;
+        }
+
+        .calc {
+            height: 470px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 50px;
+            border-radius: 18px;
+            padding: 26px 22px 30px 22px;
+            width: 289px;
+            background: #293143;
+            box-shadow: 0 18px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .calc-child {
+            margin-top: -20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        p {
+            margin-left: 90px;
+            font-size: 1rem;
+            color: #fff;
+            font-size: 20px;
+        }
+
+        #inp1 {
+            width: 100%;
+            height: 40px;
+            border: none;
+            border-radius: 4px;
+            font-size: 18px;
+            padding: 6px;
+            box-sizing: border-box;
+            margin-bottom: 18px;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        input[type="button"] {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        .num {
+            background: #fff;
+            color: #222;
+        }
+
+        .op {
+            background: #2f5b86;
+            color: #fff;
+        }
+
+        .eq {
+            background: #f08b6a;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <form class="calc" action="">
+        <div class="calc-child">
+            <p style="text-align: center; color: #fff;">CALCULATOR</p>
+            <input type="text" id="inp1">
+            <input onclick="yozfoiz()" class="num" type="button" value="%">
+            <input onclick="ochir1()" class="num" type="button" value="С">
+            <input onclick="kotta()" class="num" type="button" value="<">
+            <input onclick="karra()" class="op" type="button" value="/">
+            <br>
+            <input class="num" onclick="yoz7()" type="button" value="7">
+            <input class="num" onclick="yoz8()" type="button" value="8">
+            <input class="num" onclick="yoz9()" type="button" value="9">
+            <input class="op" onclick="ochir2()" type="button" value="x">
+            <br>
+            <input class="num" onclick="yoz4()" type="button" value="4">
+            <input class="num" onclick="yoz5()" type="button" value="5">
+            <input class="num" onclick="yoz6()" type="button" value="6">
+            <input class="op" onclick="yoz()" type="button" value="-">
+            <br>
+            <input class="num" onclick="yoz1()" type="button" value="1">
+            <input class="num" onclick="yoz2()" type="button" value="2">
+            <input class="num" onclick="yoz3()" type="button" value="3">
+            <input class="op" onclick="yozqoshu()" type="button" value="+">
+            <br>
+            <input class="num" onclick="qoshayr()" type="button" value="+/-">
+            <input class="num" onclick="yoz0()" type="button" value="0">
+            <input class="num" onclick="yoznuqta()" type="button" value=".">
+            <input class="eq" onclick="hisobla()" type="button" value="=">
+        </div>
+
+    </form>
+
+
+
+
+    <script src="sd.js"></script>
+</body>
+
+</html>
